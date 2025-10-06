@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QWidget" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>403</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>600</width>
+    <height>375</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Análise de Deputados</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>icon.png</normaloff>icon.png</iconset>
+  </property>
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0">
+    <widget class="QWidget" name="widget1" native="true">
+     <layout class="QVBoxLayout" name="verticalLayout_3">
+      <item>
+       <widget class="QGroupBox" name="groupBox">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>Filtros</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+        <property name="flat">
+         <bool>false</bool>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout">
+         <item>
+          <widget class="QLabel" name="label1">
+           <property name="text">
+            <string>Ano:</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QComboBox" name="comboBox">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="toolTip">
+            <string>Ano a ser analisado.</string>
+           </property>
+           <item>
+            <property name="text">
+             <string notr="true">2023</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2022</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2021</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2020</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2019</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2018</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2017</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2016</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2015</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2014</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2013</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2012</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2011</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2010</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2009</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2008</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2007</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2006</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2005</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2004</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2003</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2002</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">2001</string>
+            </property>
+           </item>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="label2">
+           <property name="text">
+            <string>Partidos:</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="lineEdit">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="toolTip">
+            <string>Partidos políticos a serem incluídos na análise. Use [ESPAÇO] como separador.</string>
+           </property>
+           <property name="whatsThis">
+            <string/>
+           </property>
+           <property name="clearButtonEnabled">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="label3">
+           <property name="text">
+            <string>Sensibilidade:</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QSlider" name="horizontalSlider">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="toolTip">
+            <string>Nível percentual de relação entre os deputdos a ser analisado.</string>
+           </property>
+           <property name="maximum">
+            <number>100</number>
+           </property>
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QWidget" name="widget2" native="true">
+           <layout class="QHBoxLayout" name="horizontalLayout">
+            <property name="spacing">
+             <number>2</number>
+            </property>
+            <property name="topMargin">
+             <number>0</number>
+            </property>
+            <item>
+             <widget class="QLabel" name="label4">
+              <property name="text">
+               <string notr="true">0</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="label5">
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="text">
+               <string notr="true">%</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item>
+          <spacer name="verticalSpacer">
+           <property name="orientation">
+            <enum>Qt::Vertical</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>20</width>
+             <height>40</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QFrame" name="frame">
+        <property name="frameShape">
+         <enum>QFrame::StyledPanel</enum>
+        </property>
+        <property name="frameShadow">
+         <enum>QFrame::Raised</enum>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout_2">
+         <item>
+          <widget class="QPushButton" name="pushButton">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="toolTip">
+            <string>Realiza a análise dos dados e plota os gráficos de interesse.</string>
+           </property>
+           <property name="text">
+            <string>Gerar</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QProgressBar" name="progressBar">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="toolTip">
+            <string>Progresso da análise dos dados.</string>
+           </property>
+           <property name="minimum">
+            <number>0</number>
+           </property>
+           <property name="maximum">
+            <number>100</number>
+           </property>
+           <property name="value">
+            <number>0</number>
+           </property>
+           <property name="textVisible">
+            <bool>false</bool>
+           </property>
+           <property name="invertedAppearance">
+            <bool>false</bool>
+           </property>
+           <property name="format">
+            <string notr="true">%p%</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="tab1">
+      <attribute name="title">
+       <string>Grafo</string>
+      </attribute>
+      <attribute name="toolTip">
+       <string>Grafo contendo a relação de concordância entre os deputados analisados.</string>
+      </attribute>
+      <layout class="QGridLayout" name="gridLayout"/>
+     </widget>
+     <widget class="QWidget" name="tab2">
+      <attribute name="title">
+       <string>Correlação</string>
+      </attribute>
+      <attribute name="toolTip">
+       <string>Mapa de calor que mostra o nível de concordância entre os deputados analisados.</string>
+      </attribute>
+      <layout class="QGridLayout" name="gridLayout_3"/>
+     </widget>
+     <widget class="QWidget" name="tab3">
+      <attribute name="title">
+       <string>Centralidade</string>
+      </attribute>
+      <attribute name="toolTip">
+       <string>Gráfico de centralidade dos deputados analisados.</string>
+      </attribute>
+      <layout class="QGridLayout" name="gridLayout_2"/>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>horizontalSlider</sender>
+   <signal>valueChanged(int)</signal>
+   <receiver>label4</receiver>
+   <slot>setNum(int)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>76</x>
+     <y>179</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>76</x>
+     <y>201</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+</ui>
